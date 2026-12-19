@@ -27,9 +27,10 @@ Both read the cache folder read-only and write only into a new folder inside the
 output folder you choose. They install nothing and need no administrator rights.
 They are built from chromiumcacheprobe.py and chromiumcacheprobe_gui.py in
 https://github.com/abrignoni/chromiumcacheprobe by the repository's own GitHub
-Actions workflow, and are not code signed:
+Actions workflow. On Windows they are code signed as Alexis Brignoni; on
+macOS and Linux they are not signed:
 
-  Windows   SmartScreen may ask once before running them. Unzip to a local
+  Windows   SmartScreen may still ask once before running them. Unzip to a local
             folder rather than running from a network share.
   macOS     Gatekeeper will refuse a downloaded, unsigned program on first
             run. Right-click (Control-click) it in Finder and choose Open,
